@@ -24,5 +24,6 @@ The code for the Pytorch version and prediction maps can be downloaded from the 
 -  (https://github.com/BLUE-coconut/Fewshot-VDT)
 
 ### Mindspore
-The code for the Mindspore version and prediction maps can be downloaded from the link below:
+The code for the Mindspore(mindspore_1.7.0-cuda_10.1-py_3.7) version and prediction maps can be downloaded from the link below:
 -  (https://github.com/kindergartenH/Mindspore-Fewshot-VDT)
+
