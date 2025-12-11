@@ -25,4 +25,4 @@ The code for the Pytorch version and prediction maps can be downloaded from the 
 
 ### Mindspore
 The code for the Mindspore version and prediction maps can be downloaded from the link below:
--  [VDT-2048-5i](https://github.com/VDT-2048/SEMA)
+-  (https://github.com/kindergartenH/Mindspore-Fewshot-VDT)
